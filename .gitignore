@@ -32,3 +32,36 @@ desktop.ini
 
 # Misc
 *.log
+node_modules/
+.venv/
+*.pyc
+.next/
+.cache/
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+*.model
+*.apk
+*.exe
+*.msi
+*.dll
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mkv
+*.avi
+*.mov
+screenshots/
+.github/workflows/
